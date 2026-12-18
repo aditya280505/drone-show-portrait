@@ -8,9 +8,7 @@ Turn any photo into a drone light show, right in your browser.
 
 <br>
 
-### [&nbsp;&nbsp;LAUNCH THE SHOW&nbsp;&nbsp;](https://aditya280505.github.io/drone-show-portrait/)
-
-<sub>Live demo: aditya280505.github.io/drone-show-portrait</sub>
+### [Click here to see the live demo](https://aditya280505.github.io/drone-show-portrait/)
 
 </div>
 
