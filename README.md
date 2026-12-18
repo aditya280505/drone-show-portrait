@@ -1,90 +1,107 @@
-<h1 align="center">🚁 Drone Show Portrait</h1>
+# Drone Show Portrait
 
-<p align="center">
-  <b>Turn any photo into a glowing drone light show.</b><br>
-  Drones rise from a city skyline ➜ spin into a globe ➜ form <i>your face</i> ➜ fireworks light up the night.
-</p>
+Convert any photograph into a drone light show, rendered entirely in the browser.
 
-<p align="center">
-  <a href="https://aditya280505.github.io/drone-show-portrait/">
-    <img src="https://img.shields.io/badge/▶_TRY_IT_LIVE-ff9f1c?style=for-the-badge" alt="Try it live">
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/100%25-runs_in_your_browser-2ec4b6?style=flat-square">
-  <img src="https://img.shields.io/badge/photos-never_uploaded-e71d36?style=flat-square">
-  <img src="https://img.shields.io/badge/no-libraries-5e60ce?style=flat-square">
-  <img src="https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square">
-</p>
+**Live demo:** https://aditya280505.github.io/drone-show-portrait/
 
 ---
 
-## 🎬 Make your own in 3 steps
+## Overview
 
-| Step | What to do |
-|:---:|---|
-| **1️⃣** | Open the **[live page](https://aditya280505.github.io/drone-show-portrait/)** |
-| **2️⃣** | Click **Choose a photo**, or drag a picture onto the page. Optionally type a name. |
-| **3️⃣** | Sit back and watch. Your portrait is ready in about 10 seconds. |
+Drone Show Portrait simulates a night-time drone display. Thousands of luminous drones launch from behind a city skyline, assemble into a rotating globe, and then reposition to form a portrait generated from a user-supplied photo. A name can be written beneath the portrait in single-stroke drone lettering, while synthesized fireworks and sound play in the background.
 
-> 💡 **Best results:** a clear, front-facing photo with a plain background.
+The project is built with plain HTML, CSS and JavaScript on a single `<canvas>`. It has no dependencies, no build step and no backend.
 
----
+## Features
 
-## ✨ What you get
+- Automatic background removal and face detection that work across skin tones, backgrounds and exposure levels, including black-and-white photographs
+- Portrait rendered as a dense grid of drones for the face, with line-art drones for hair and clothing
+- Choreographed 27-second loop: launch, globe, portrait hold, globe, return
+- Subtle motion during the hold phase: breathing, hair sway and eye blinks
+- Custom name rendered in a single-stroke drone font
+- Procedural fireworks with synthesized audio (Web Audio API), no sound files
+- Export of the complete scene as a PNG image
+- Responsive layout; optimized for both desktop and mobile screens
 
-- 🧑 Works with **any photo**: any skin tone, any background, even black and white
-- 🌍 Thousands of drones that rise, **spin into a globe**, then draw **your face**
-- ✍️ Your **name** written in drone letters under the portrait
-- 🎆 **Fireworks** with real-sounding firecracker audio
-- 📥 **Save** the final scene as a PNG picture
-- 📱 Smooth on laptops **and phones**
+## Privacy
 
----
+All processing happens locally in the user's browser. Photographs are never uploaded, stored or transmitted. The application makes no network requests and uses no analytics or tracking.
 
-## 🔒 Your photo stays private
+## Usage
 
-Everything runs **inside your browser**. Your photo is **never uploaded**, saved or shared. There is no server, no tracking and no sign-up.
+1. Open the live demo.
+2. Select **Choose a photo**, or drag and drop an image onto the page.
+3. Optionally enter a name.
+4. The portrait is fully formed approximately 8 seconds into the loop.
 
----
+For best results, use a front-facing photograph with a reasonably plain background.
 
-## 🎛 Controls
+### Controls
 
-The buttons appear at the bottom of the screen. Move the mouse (or tap) to show them.
+| Key | Action |
+|-----|--------|
+| `U` | Load a different photo |
+| `N` | Set or change the name |
+| `R` | Replay the show from the start |
+| `S` | Save the current scene as a PNG |
+| `M` | Toggle sound |
 
-| Button | Key | What it does |
-|:---:|:---:|---|
-| 🖼 Photo | `U` | Choose a different photo |
-| 🔤 Name | `N` | Change the name |
-| 🔁 Replay | `R` | Start the show again |
-| 💾 Save | `S` | Download the picture |
-| 🔊 Sound | `M` | Turn sound on or off |
+Clicking the sky skips directly to the portrait reveal. The control bar fades out after a few seconds of inactivity and reappears on mouse movement or touch.
 
-👆 **Tip:** click anywhere in the sky to jump straight to the reveal.
+### URL parameters
 
-🔗 **Share with a name:** add `?name=PRIYA` to the link, like
-`https://aditya280505.github.io/drone-show-portrait/?name=PRIYA`
+| Parameter | Description | Example |
+|-----------|-------------|---------|
+| `name` | Text written beneath the portrait (up to 24 characters) | `?name=PRIYA` |
+| `photo` | URL of an image to load | `?photo=https://example.com/me.jpg` |
 
----
+The `photo` parameter requires the image host to allow cross-origin access.
 
-## 💻 Run it on your own computer
+## Running locally
 
-1. Click the green **Code** button ➜ **Download ZIP** and unzip it.
-2. Double-click **`index.html`**. That's it. No installing needed.
+1. Download or clone this repository.
+2. Open `index.html` in any modern browser. No server is required.
 
-*Want your photo built in permanently?* Run `python3 make-photo.py your-photo.jpg`, then open `index.html`.
+### Embedding a photo permanently
 
----
+To bundle a specific photo so the page loads it automatically, run one of the following from the project folder:
 
-## 🛠 Built with
+```
+python3 make-photo.py your-photo.jpg
+```
+```
+node make-photo.js your-photo.jpg
+```
 
-Plain **HTML, CSS and JavaScript** on a single canvas, plus the Web Audio API. No frameworks, no libraries, no build step.
+Either command writes `photo.js`, which stores the image as a base64 data URL. Note that a public repository exposes any photo embedded this way.
 
----
+## Project structure
 
-## 📄 License
+```
+.
+├── index.html        Page structure and control bar
+├── style.css         Layout and interface styling
+├── drone-show.js     Image analysis, drone placement, animation, fireworks, audio
+├── photo.js          Optional embedded photo (empty by default)
+├── make-photo.py     Script to generate photo.js (Python)
+└── make-photo.js     Script to generate photo.js (Node.js)
+```
 
-**MIT**: free to use, change and share.
+## How it works
 
-<p align="center">Made with ❤️ by <a href="https://github.com/aditya280505">aditya280505</a></p>
+1. **Image analysis.** The photo is downscaled, the background is estimated with k-means clustering and removed by flood fill, and the face is located using a YCbCr skin-tone test. Brightness is normalized so that dark and bright photos produce a clear face.
+2. **Drone placement.** Drones are placed along the subject outline, on a hex grid across the skin, and along brightness edges for hair and clothing. Dark facial features are left as gaps so that eyes, brows and mouth remain visible.
+3. **Animation.** Each drone follows an eased path between a launch position, a point on a rotating Fibonacci sphere, and its portrait position.
+4. **Effects.** Fireworks are drawn with additive blending behind the drones, and their sound is synthesized live with the Web Audio API.
+
+## Browser support
+
+Current versions of Chrome, Edge, Firefox and Safari on desktop and mobile. Audio requires a user interaction before it can start, which is a browser restriction.
+
+## License
+
+Released under the MIT License.
+
+## Author
+
+[aditya280505](https://github.com/aditya280505)
