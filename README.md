@@ -1,55 +1,90 @@
 <h1 align="center">🚁 Drone Show Portrait</h1>
 
 <p align="center">
-  Turn any photo into a drone light show.<br>
-  Thousands of glowing drones rise from a city skyline, form a spinning globe, then fly into your portrait, with your name and fireworks.
+  <b>Turn any photo into a glowing drone light show.</b><br>
+  Drones rise from a city skyline ➜ spin into a globe ➜ form <i>your face</i> ➜ fireworks light up the night.
 </p>
 
 <p align="center">
-  <a href="https://YOUR-USERNAME.github.io/drone-show-portrait/"><b>▶ Try it live</b></a>
+  <a href="https://aditya280505.github.io/drone-show-portrait/">
+    <img src="https://img.shields.io/badge/▶_TRY_IT_LIVE-ff9f1c?style=for-the-badge" alt="Try it live">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/100%25-runs_in_your_browser-2ec4b6?style=flat-square">
+  <img src="https://img.shields.io/badge/photos-never_uploaded-e71d36?style=flat-square">
+  <img src="https://img.shields.io/badge/no-libraries-5e60ce?style=flat-square">
+  <img src="https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square">
 </p>
 
 ---
 
-## ✨ Features
-- Works with **any photo**: light or dark skin, any background, even black-and-white
-- Drones rise from the skyline → spin into a **globe** → form **your face**
-- Your **name** written in single-stroke drone letters
-- **Fireworks** with synthesized firecracker sound
-- **Save** the final scene as a PNG
-- Smooth on laptops and phones
+## 🎬 Make your own in 3 steps
 
-## 🔒 Privacy
-Everything runs **inside your browser**. Your photo is never uploaded, stored or sent anywhere. No servers, no tracking, no libraries.
+| Step | What to do |
+|:---:|---|
+| **1️⃣** | Open the **[live page](https://aditya280505.github.io/drone-show-portrait/)** |
+| **2️⃣** | Click **Choose a photo**, or drag a picture onto the page. Optionally type a name. |
+| **3️⃣** | Sit back and watch. Your portrait is ready in about 10 seconds. |
 
-## 🚀 How to use
-1. Open the **[live page](https://YOUR-USERNAME.github.io/drone-show-portrait/)**
-2. Click **Choose a photo** (or drag and drop an image)
-3. Type a name (optional)
-4. Watch the show. Click the sky to jump to the reveal.
+> 💡 **Best results:** a clear, front-facing photo with a plain background.
 
-Tip: a clear, front-facing photo with a plain background looks best.
+---
+
+## ✨ What you get
+
+- 🧑 Works with **any photo**: any skin tone, any background, even black and white
+- 🌍 Thousands of drones that rise, **spin into a globe**, then draw **your face**
+- ✍️ Your **name** written in drone letters under the portrait
+- 🎆 **Fireworks** with real-sounding firecracker audio
+- 📥 **Save** the final scene as a PNG picture
+- 📱 Smooth on laptops **and phones**
+
+---
+
+## 🔒 Your photo stays private
+
+Everything runs **inside your browser**. Your photo is **never uploaded**, saved or shared. There is no server, no tracking and no sign-up.
+
+---
 
 ## 🎛 Controls
 
-| Key | Action |
-|-----|--------|
-| `U` | Change photo |
-| `N` | Change name |
-| `R` | Replay |
-| `S` | Save picture |
-| `M` | Sound on/off |
+The buttons appear at the bottom of the screen. Move the mouse (or tap) to show them.
 
-You can also share a link with a name: `?name=PRIYA`
+| Button | Key | What it does |
+|:---:|:---:|---|
+| 🖼 Photo | `U` | Choose a different photo |
+| 🔤 Name | `N` | Change the name |
+| 🔁 Replay | `R` | Start the show again |
+| 💾 Save | `S` | Download the picture |
+| 🔊 Sound | `M` | Turn sound on or off |
 
-## 💻 Run on your computer
-1. Download this repository (**Code → Download ZIP**) and unzip it
-2. Double-click `index.html`
+👆 **Tip:** click anywhere in the sky to jump straight to the reveal.
 
-To embed your own photo permanently, run `python3 make-photo.py your-photo.jpg`.
+🔗 **Share with a name:** add `?name=PRIYA` to the link, like
+`https://aditya280505.github.io/drone-show-portrait/?name=PRIYA`
+
+---
+
+## 💻 Run it on your own computer
+
+1. Click the green **Code** button ➜ **Download ZIP** and unzip it.
+2. Double-click **`index.html`**. That's it. No installing needed.
+
+*Want your photo built in permanently?* Run `python3 make-photo.py your-photo.jpg`, then open `index.html`.
+
+---
 
 ## 🛠 Built with
-Plain HTML, CSS and JavaScript on one `<canvas>`, plus the Web Audio API. No frameworks and no build step.
+
+Plain **HTML, CSS and JavaScript** on a single canvas, plus the Web Audio API. No frameworks, no libraries, no build step.
+
+---
 
 ## 📄 License
-MIT. Free to use and modify.
+
+**MIT**: free to use, change and share.
+
+<p align="center">Made with ❤️ by <a href="https://github.com/aditya280505">aditya280505</a></p>
