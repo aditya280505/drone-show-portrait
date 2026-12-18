@@ -1,60 +1,59 @@
-\<div align="center">
+<div align="center">
 
 # DRONE SHOW PORTRAIT
 
-### Your face. Written in light.
+**Your face. Written in light.**
 
-Turn any photo into a beautiful drone light show, right in your browser.
+Turn any photo into a drone light show, right in your browser.
 
-\<br>
+<br>
 
-\<a href="[https://aditya280505.github.io/drone-show-portrait/](https://aditya280505.github.io/drone-show-portrait/)">   \<img src="[https://img.shields.io/badge/▶\_LAUNCH_THE_SHOW-Click_Here-0F766E?style=for-the-badge](https://img.shields.io/badge/▶_LAUNCH_THE_SHOW-Click_Here-0F766E?style=for-the-badge)" alt="Launch the Show"> \</a>
+### [&nbsp;&nbsp;LAUNCH THE SHOW&nbsp;&nbsp;](https://aditya280505.github.io/drone-show-portrait/)
 
-\<br>\<br>
+<sub>Live demo: aditya280505.github.io/drone-show-portrait</sub>
 
-`SKYLINE` → `GLOBE` → `PORTRAIT` → `FIREWORKS`
+</div>
 
-*Watch your photo come alive with thousands of glowing drones.*
+<br>
 
-\</div>
+<div align="center">
 
----
+`SKYLINE` &nbsp;&rarr;&nbsp; `GLOBE` &nbsp;&rarr;&nbsp; `PORTRAIT` &nbsp;&rarr;&nbsp; `FIREWORKS`
 
-## ✨ How to Use
+<sub>Drones lift off, spin into a sphere, form your face, and the night lights up.</sub>
 
-1. Click **LAUNCH THE SHOW** above.
-2. Upload your favourite photo.
-3. Enter your name (optional).
-4. Wait a few seconds and enjoy your drone show!
-
-> 💡 **Tip:** A clear, front-facing photo with a plain background gives the best results.
-
-## ⌨️ Keyboard Shortcuts
-
-|       Key      | Action       |
-| :------------: | ------------ |
-| \<kbd>U\</kbd> | Change Photo |
-| \<kbd>N\</kbd> | Change Name  |
-| \<kbd>R\</kbd> | Replay Show  |
-| \<kbd>S\</kbd> | Save as PNG  |
-| \<kbd>M\</kbd> | Toggle Sound |
-
-## 💻 Run Locally
-
-1. Download the project using **Code → Download ZIP**.
-2. Extract the ZIP folder.
-3. Open `index.html` in your browser.
-
-No installation required.
-
-## 🔒 Privacy
-
-Your photo stays on your device. Nothing is uploaded or stored on a server.
+</div>
 
 ---
 
-\<div align="center">
+## How to use
 
-**Every Photo Deserves Its Own Light Show.**
+| Step | Action |
+|:----:|--------|
+| **01** | Open the live demo |
+| **02** | Click **Choose a photo**, or drag and drop an image onto the page |
+| **03** | Optionally type a name |
+| **04** | Wait about 10 seconds for the portrait to form |
 
-\</div>
+> **Tip:** a clear, front-facing photo with a plain background works best.
+
+### Keyboard shortcuts
+
+| <kbd>U</kbd> | <kbd>N</kbd> | <kbd>R</kbd> | <kbd>S</kbd> | <kbd>M</kbd> |
+|:---:|:---:|:---:|:---:|:---:|
+| Change photo | Change name | Replay | Save as PNG | Sound on/off |
+
+---
+
+## Download and run locally
+
+1. Click **Code**, then **Download ZIP**, and unzip the folder.
+2. Double-click `index.html`.
+
+No installation needed.
+
+---
+
+## Privacy
+
+> Everything runs in your browser. Your photo is never uploaded or stored.
