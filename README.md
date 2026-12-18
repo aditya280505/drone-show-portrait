@@ -1,39 +1,59 @@
-# 🌌 Drone Show Portrait
+<div align="center">
 
-### Every Photo Deserves Its Own Light Show.
+# DRONE SHOW PORTRAIT
 
-Turn your photo into a beautiful drone light show right in your browser.
+**Your face. Written in light.**
 
-**[🚀 Open Live Demo](https://aditya280505.github.io/drone-show-portrait/)**
+Turn any photo into a drone light show, right in your browser.
 
-## How to Use
+<br>
 
-1. Open the live demo.
-2. Choose a photo or drag and drop an image.
-3. Enter your name (optional).
-4. Wait approximately 10 seconds for your drone portrait to form.
-5. Save your creation as a PNG.
+### [&nbsp;&nbsp;LAUNCH THE SHOW&nbsp;&nbsp;](https://aditya280505.github.io/drone-show-portrait/)
 
-**Tip:** Use a clear, front-facing photo with a plain background for the best results.
+<sub>Live demo: aditya280505.github.io/drone-show-portrait</sub>
 
-## Keyboard Controls
+</div>
 
-| Key | Action |
-|:---:|---|
-| `U` | Change Photo |
-| `N` | Change Name |
-| `R` | Replay Show |
-| `S` | Save as PNG |
-| `M` | Toggle Sound |
+<br>
 
-## Run Locally
+<div align="center">
 
-1. Click **Code → Download ZIP**.
-2. Extract the downloaded ZIP file.
-3. Open `index.html` in your browser.
+`SKYLINE` &nbsp;&rarr;&nbsp; `GLOBE` &nbsp;&rarr;&nbsp; `PORTRAIT` &nbsp;&rarr;&nbsp; `FIREWORKS`
 
-No installation required.
+<sub>Drones lift off, spin into a sphere, form your face, and the night lights up.</sub>
+
+</div>
+
+---
+
+## How to use
+
+| Step | Action |
+|:----:|--------|
+| **01** | Open the live demo |
+| **02** | Click **Choose a photo**, or drag and drop an image onto the page |
+| **03** | Optionally type a name |
+| **04** | Wait about 10 seconds for the portrait to form |
+
+> **Tip:** a clear, front-facing photo with a plain background works best.
+
+### Keyboard shortcuts
+
+| <kbd>U</kbd> | <kbd>N</kbd> | <kbd>R</kbd> | <kbd>S</kbd> | <kbd>M</kbd> |
+|:---:|:---:|:---:|:---:|:---:|
+| Change photo | Change name | Replay | Save as PNG | Sound on/off |
+
+---
+
+## Download and run locally
+
+1. Click **Code**, then **Download ZIP**, and unzip the folder.
+2. Double-click `index.html`.
+
+No installation needed.
+
+---
 
 ## Privacy
 
-Everything runs directly in your browser. Your photo is never uploaded to a server or stored.
+> Everything runs in your browser. Your photo is never uploaded or stored.
