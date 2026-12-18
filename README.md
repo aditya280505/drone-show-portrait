@@ -2,55 +2,39 @@
 
 # DRONE SHOW PORTRAIT
 
-**Your face. Written in light.**
+**Your photo. Your drone show.**
 
-Turn any photo into a drone light show, right in your browser.
+Turn your photo into a beautiful light show!
 
 <br>
 
-<a href="https://aditya280505.github.io/drone-show-portrait/">
-  <img src="https://img.shields.io/badge/LAUNCH_THE_SHOW-Click_Here-0F766E?style=for-the-badge" alt="Launch the Show">
-</a>
+### 🚀 [CLICK HERE TO START](https://aditya280505.github.io/drone-show-portrait/)
 
-<br><br>
+**How to use:**
 
-`SKYLINE` &nbsp; → &nbsp; `GLOBE` &nbsp; → &nbsp; `PORTRAIT` &nbsp; → &nbsp; `FIREWORKS`
+1. Click the button above.
+2. Upload your photo.
+3. Enter your name (optional).
+4. Wait and enjoy your drone show!
 
-<sub>Drones lift off, spin into a sphere, form your face, and the night lights up.</sub>
+**Tip:** Use a clear face photo for the best result.
+
+---
+
+**Keyboard Shortcuts**
+
+| Key | Action |
+|:---:|---|
+| U | Change Photo |
+| N | Change Name |
+| R | Replay Show |
+| S | Save Image |
+| M | Sound On/Off |
+
+---
+
+**Run on your computer:** Download ZIP → Extract → Open `index.html`.
+
+**Privacy:** Your photo stays on your device. It is never uploaded.
 
 </div>
-
----
-
-## How to use
-
-| Step | Action |
-|:----:|--------|
-| **01** | Click **LAUNCH THE SHOW** above to open the website |
-| **02** | Click **Choose a photo**, or drag and drop an image |
-| **03** | Optionally type a name |
-| **04** | Wait about 10 seconds for your portrait to form |
-
-> **Tip:** A clear, front-facing photo with a plain background works best.
-
-### Keyboard shortcuts
-
-| <kbd>U</kbd> | <kbd>N</kbd> | <kbd>R</kbd> | <kbd>S</kbd> | <kbd>M</kbd> |
-|:---:|:---:|:---:|:---:|:---:|
-| Change photo | Change name | Replay | Save as PNG | Sound on/off |
-
----
-
-## Download and run locally
-
-1. Click **Code → Download ZIP**.
-2. Extract the downloaded folder.
-3. Double-click `index.html`.
-
-No installation needed.
-
----
-
-## Privacy
-
-> Everything runs in your browser. Your photo is never uploaded or stored.
